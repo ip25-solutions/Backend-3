@@ -1,0 +1,25 @@
+{
+  "name": "shipnow",
+  "version": "1.0.0",
+  "description": "API REST para la plataforma de logistica ShipNow",
+  "type": "module",
+  "main": "src/servidor.js",
+  "scripts": {
+    "start": "node src/servidor.js"
+  },
+  "keywords": [
+    "api",
+    "logistica",
+    "shipnow"
+  ],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.2"
+  }
+}
